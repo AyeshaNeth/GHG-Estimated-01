@@ -1,0 +1,7 @@
+vehicle_class,factor_g_per_km_normal,factor_g_per_s_idle,factor_g_per_event_accel
+car,192.0,1.8,28.0
+motorbike,90.0,0.8,12.0
+three_wheeler,120.0,1.2,18.0
+van,250.0,2.2,36.0
+bus,820.0,6.5,110.0
+truck,950.0,7.5,140.0
